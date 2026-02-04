@@ -1,0 +1,8 @@
+Video URL:
+https://proteinshake332.github.io/player/?list=https://raw.githubusercontent.com/proteinshake332/a1250fe4ba5d97c9/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://proteinshake332.github.io/player/?list=https://raw.githubusercontent.com/proteinshake332/a1250fe4ba5d97c9/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Eng Sub-Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/e9469e83b8daa1d50e5a4aa436a99843.ass
